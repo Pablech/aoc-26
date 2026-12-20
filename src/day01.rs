@@ -10,7 +10,7 @@ fn part1(input: &str) -> u32 {
     for n in nums {
         *count.entry(n).or_insert(0) += 1;
     }
-    let mut order:Vec<_> = count.into_iter().collect();
+    let mut order: Vec<_> = count.into_iter().collect();
     order.sort_by(|a, b| b.1.cmp(&a.1));
 
     let mut total: u32 = order[0].0;

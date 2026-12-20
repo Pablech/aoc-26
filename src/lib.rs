@@ -1,5 +1,6 @@
 #![allow(dead_code, unused_imports)]
 pub mod day01;
+pub mod day02;
 
 use std::env;
 use std::fs;
